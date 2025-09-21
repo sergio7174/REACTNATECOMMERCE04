@@ -1,20 +1,17 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-
+import "react-native-gesture-handler";
+import Navigator from "./src/Navigator/Navigator";
+import { UserProvider } from "./src/context/UserContext";
+import { UserDataProvider } from "./src/context/UserDataContext";
+import { ModalPortal } from "react-native-modals";
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <>
+      <UserProvider>
+        <UserDataProvider>
+          <Navigator />
+          <ModalPortal />
+        </UserDataProvider>
+      </UserProvider>
+    </>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
