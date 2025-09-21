@@ -1,6 +1,6 @@
 <h1 align ="center" > 🖥️ 📸 📱 🤖 - React-Native-Ecommerce 04  </h1>
 <h3  align ="center"> 
-A boilerplate for a Ecommerce mobile app using React Native and Context, Firebase Auth. IOs and Android </h3>
+A boilerplate for a Ecommerce mobile app using React Native and Context, Firebase Auth. IOs and Android, Backend Data From JSON file </h3>
 <br>
 
   * [Configuration and Setup](#configuration-and-setup)
